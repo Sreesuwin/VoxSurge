@@ -1,0 +1,51 @@
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.spec
+venv/
+.venv/
+env/
+
+# ─── Environment / Secrets ────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+api/.env
+
+# ─── Database / Vector Store ──────────────────────────────────────────────────
+api/chroma_db/
+api/chroma_db_v2/
+*.db
+*.sqlite3
+
+# ─── Audio / Temp Files ───────────────────────────────────────────────────────
+api/temp_audio/
+*.webm
+*.wav
+*.mp3
+
+# ─── Next.js / Node ───────────────────────────────────────────────────────────
+web/node_modules/
+web/.next/
+web/out/
+web/.vercel/
+web/coverage/
+*.tsbuildinfo
+web/next-env.d.ts
+
+# ─── OS ───────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── IDE ──────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp

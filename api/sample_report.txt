@@ -1,0 +1,25 @@
+Patient ID: 12345
+Date: 2024-01-15
+
+LABORATORY REPORT
+
+Complete Blood Count (CBC):
+- Hemoglobin: 13.5 g/dL (Normal Range: 13.5-17.5)
+- WBC Count: 11,200 /μL (Normal Range: 4,500-11,000) - High
+- Platelet Count: 180,000 /μL (Normal Range: 150,000-400,000)
+- RBC Count: 4.8 million/μL (Normal Range: 4.5-5.5)
+
+Metabolic Panel:
+- Glucose (Fasting): 105 mg/dL (Normal Range: 70-100) - High
+- Creatinine: 1.1 mg/dL (Normal Range: 0.7-1.3)
+- Sodium: 140 mEq/L (Normal Range: 136-145)
+- Potassium: 4.2 mEq/L (Normal Range: 3.5-5.0)
+
+Liver Function Tests:
+- ALT: 45 U/L (Normal Range: 7-56)
+- AST: 38 U/L (Normal Range: 10-40)
+- Total Bilirubin: 0.9 mg/dL (Normal Range: 0.1-1.2)
+
+IMPRESSION:
+Slightly elevated WBC count may indicate mild infection or inflammation.
+Fasting glucose slightly elevated - recommend monitoring.

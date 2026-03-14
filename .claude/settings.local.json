@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -E \"\\\\.\\(py|md|txt|json|yaml|js|jsx|ts|tsx\\)$\")",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(node node_modules/next/dist/bin/next --help)",
+      "Bash(python -c \"import ast; ast.parse\\(open\\(''pdf_generator.py''\\).read\\(\\)\\); print\\(''pdf_generator.py: OK''\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\(''engine.py''\\).read\\(\\)\\); print\\(''engine.py: OK''\\)\")",
+      "Bash(curl -s -X POST http://localhost:8000/register -H \"Content-Type: application/json\" -d '{\"\"username\"\":\"\"test_doc_123\"\",\"\"password\"\":\"\"testpass\"\"}')",
+      "Bash(curl -s -X POST http://localhost:8000/register -H \"Content-Type: application/json\" -d '{\"\"username\"\":\"\"test_doc_verify\"\",\"\"password\"\":\"\"testpass123\"\"}')",
+      "Bash(curl -s -X GET http://localhost:8000/health)",
+      "Bash(curl -s -X POST http://localhost:8000/login -H \"Content-Type: application/x-www-form-urlencoded\" -d \"username=test_doc_verify&password=testpass123\")",
+      "Bash(python -c \":*)",
+      "Bash(curl -s -X POST http://localhost:8000/login -H \"Content-Type: application/x-www-form-urlencoded\" -d \"username=test_doctor&password=test123\")",
+      "Bash(pip install:*)",
+      "Bash(nslookup db.opxgqbvcyzhhsdtstykh.supabase.co)",
+      "Bash(ping -4 db.opxgqbvcyzhhsdtstykh.supabase.co -n 1)",
+      "Bash(ping -6 db.opxgqbvcyzhhsdtstykh.supabase.co -n 1)",
+      "Bash(curl -s -X POST http://localhost:8000/register -H \"Content-Type: application/json\" -d '{\"\"username\"\":\"\"dr_supabase_test\"\",\"\"password\"\":\"\"secure123\"\"}')",
+      "Bash(curl -s -X POST http://localhost:8000/login -H \"Content-Type: application/x-www-form-urlencoded\" -d \"username=dr_supabase_test&password=secure123\")",
+      "Bash(taskkill //F //IM node.exe)",
+      "Bash(curl -s http://localhost:8000/health)",
+      "Bash(ffmpeg -version)",
+      "Bash(taskkill /F /IM python.exe)",
+      "Bash(taskkill /F /IM python.exe /T)",
+      "Bash(taskkill /F /IM uvicorn.exe /T)",
+      "Bash(cmd /c \"taskkill /F /IM python.exe /T & taskkill /F /IM uvicorn.exe /T & echo done\")",
+      "Bash(cmd /c \"rmdir /S /Q \"\"F:\\\\Projects\\\\Design Project\\\\SurgicalAssistant\\\\api\\\\chroma_db\"\"\")",
+      "Bash(gh auth:*)",
+      "Bash(git --version)"
+    ]
+  }
+}
